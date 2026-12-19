@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12 19:25",
+  "last_updated": "2026-12-19 09:56",
   "categories": [
     {
       "name": "נציגות FLIRExpand",
@@ -84,184 +84,226 @@
   ],
   "products": [
     {
-      "name": "מסור שרשרת נטען DEWALT DCMCS565N 18V XR (גוף בלבד)",
-      "price": "₪1,355המחיר המקורי היה: ₪1,355.₪1,130המחיר הנוכחי הוא: ₪1,130.",
+      "name": "מצלמת צנרת מאזנת (Self-Leveling) כולל משדר | דגם WPS-A2-C23AB | מסך \"9",
+      "price": "₪7,070המחיר המקורי היה: ₪7,070.₪6,875המחיר הנוכחי הוא: ₪6,875.",
       "image": "https://www.dna-tools.co.il/wp-content/themes/kadence-child/images/hot-sale01.svg",
-      "url": "/?orderby=date&add-to-cart=24169"
+      "url": "https://www.dna-tools.co.il/product/%d7%9e%d7%a6%d7%9c%d7%9e%d7%aa-%d7%91%d7%99%d7%95%d7%91-%d7%9c%d7%a6%d7%a0%d7%a8%d7%aa-30-%d7%9e%d7%98%d7%a8-hd/?add-to-cart=146"
     },
     {
-      "name": "מכשיר מופות חשמליות לגבריט 32-160 מ\"מ",
-      "price": "₪4,050המחיר המקורי היה: ₪4,050.₪3,258המחיר הנוכחי הוא: ₪3,258.",
+      "name": "מד לחות מקצועי FLIR MR60",
+      "price": "₪3,131המחיר המקורי היה: ₪3,131.₪2,640המחיר הנוכחי הוא: ₪2,640.",
       "image": "https://www.dna-tools.co.il/wp-content/themes/kadence-child/images/hot-sale01.svg",
-      "url": "/?orderby=date&add-to-cart=206"
+      "url": "https://www.dna-tools.co.il/product/%d7%9e%d7%93-%d7%9c%d7%97%d7%95%d7%aa-%d7%9e%d7%90%d7%aa%d7%a8-%d7%a0%d7%96%d7%99%d7%9c%d7%95%d7%aa-flir-mr60/?add-to-cart=620"
+    },
+    {
+      "name": "סט מוטות אוקולון מלא 1.5 מטר (10 יח')",
+      "price": "₪1,869המחיר המקורי היה: ₪1,869.₪1,840המחיר הנוכחי הוא: ₪1,840.",
+      "image": "https://www.dna-tools.co.il/wp-content/themes/kadence-child/images/hot-sale01.svg",
+      "url": "https://www.dna-tools.co.il/product/%d7%a1%d7%98-%d7%9e%d7%95%d7%98%d7%95%d7%aa-%d7%90%d7%95%d7%a7%d7%95%d7%9c%d7%95%d7%9f-%d7%9e%d7%9c%d7%90-1-5-%d7%9e%d7%98%d7%a8-15-%d7%99%d7%97/?add-to-cart=14569"
     },
     {
       "name": "מעגל למכשיר לחיצה מולטיגול עד 32 מ\"מ",
       "price": "₪197המחיר המקורי היה: ₪197.₪149המחיר הנוכחי הוא: ₪149.",
       "image": "https://www.dna-tools.co.il/wp-content/themes/kadence-child/images/hot-sale01.svg",
-      "url": "/?orderby=date&add-to-cart=153"
-    },
-    {
-      "name": "סט מוטות פלדה 1 מטר (5 יח') כולל ראשים וידית",
-      "price": "₪1,169המחיר המקורי היה: ₪1,169.₪860המחיר הנוכחי הוא: ₪860.",
-      "image": "https://www.dna-tools.co.il/wp-content/themes/kadence-child/images/hot-sale01.svg",
-      "url": "/?orderby=date&add-to-cart=14571"
-    },
-    {
-      "name": "מצלמת צנרת מאזנת (Self-Leveling) כולל משדר | דגם WPS-A2-C23AB | מסך \"9",
-      "price": "₪7,070המחיר המקורי היה: ₪7,070.₪6,875המחיר הנוכחי הוא: ₪6,875.",
-      "image": "https://www.dna-tools.co.il/wp-content/themes/kadence-child/images/hot-sale01.svg",
-      "url": "/?orderby=date&add-to-cart=146"
-    },
-    {
-      "name": "מד לחות 5 ב-1 עם MR77 METERLiNK",
-      "price": "₪4,697המחיר המקורי היה: ₪4,697.₪4,100המחיר הנוכחי הוא: ₪4,100.",
-      "image": "https://www.dna-tools.co.il/wp-content/themes/kadence-child/images/hot-sale01.svg",
-      "url": "/?orderby=date&add-to-cart=618"
-    },
-    {
-      "name": "מכשיר גרוב הידראולי למכונת הברגות, 2 עד 12 צול",
-      "price": "₪11,615המחיר המקורי היה: ₪11,615.₪8,250המחיר הנוכחי הוא: ₪8,250.",
-      "image": "https://www.dna-tools.co.il/wp-content/themes/kadence-child/images/hot-sale01.svg",
-      "url": "/?orderby=date&add-to-cart=909"
-    },
-    {
-      "name": "מצלמת צנרת מתפלסת (Self-Leveling) | ראש 28 מ\"מ WPS-A1-C28 | ממשק עברית",
-      "price": "₪5,200המחיר המקורי היה: ₪5,200.₪4,185המחיר הנוכחי הוא: ₪4,185.",
-      "image": "https://www.dna-tools.co.il/wp-content/themes/kadence-child/images/hot-sale01.svg",
-      "url": "/?orderby=date&add-to-cart=683"
-    },
-    {
-      "name": "בלון גומי לצנרת (בחר מידה)",
-      "price": "החל מ:₪265",
-      "image": "https://www.dna-tools.co.il/wp-content/uploads/2025/04/בלון-גומי-50-ממ-300x300.jpg",
-      "url": "https://www.dna-tools.co.il/product/%d7%91%d7%9c%d7%95%d7%9f-%d7%92%d7%95%d7%9e%d7%99-2-%d7%90%d7%99%d7%a0%d7%a5-%d7%91%d7%9c%d7%95%d7%9f-%d7%91%d7%93%d7%99%d7%a7/"
+      "url": "https://www.dna-tools.co.il/product/%d7%9e%d7%a2%d7%92%d7%9c-%d7%9c%d7%9e%d7%9b%d7%a9%d7%99%d7%a8-%d7%9c%d7%97%d7%99%d7%a6%d7%94-%d7%9e%d7%95%d7%9c%d7%98%d7%99%d7%92%d7%95%d7%9c-%d7%90%d7%a1-%d7%a4%d7%99-%d7%a2%d7%93-32-%d7%9e%d7%9e/?add-to-cart=153"
     },
     {
       "name": "מצלמת צנרת 23 מ\"מ | כבל 20 מטר WPS-A0-C23",
       "price": "₪3,939המחיר המקורי היה: ₪3,939.₪3,050המחיר הנוכחי הוא: ₪3,050.",
       "image": "https://www.dna-tools.co.il/wp-content/themes/kadence-child/images/hot-sale01.svg",
-      "url": "/?orderby=date&add-to-cart=7491"
+      "url": "https://www.dna-tools.co.il/product/%d7%9e%d7%a6%d7%9c%d7%9e%d7%aa-%d7%91%d7%99%d7%95%d7%91-%d7%9c%d7%90%d7%99%d7%a0%d7%a1%d7%98%d7%9c%d7%98%d7%95%d7%a8%d7%99%d7%9d/?add-to-cart=7491"
     },
     {
-      "name": "מגרדת צינורות מהירה 0600 ידנית או למברגה הרנר (בחר קוטר)",
-      "price": "החל מ:₪1,195",
-      "image": "https://www.dna-tools.co.il/wp-content/uploads/2026/12/scraper-0600-300x230.png",
-      "url": "https://www.dna-tools.co.il/product/%d7%9e%d7%92%d7%a8%d7%93%d7%aa-%d7%a6%d7%99%d7%a0%d7%95%d7%a8%d7%95%d7%aa-%d7%9e%d7%94%d7%99%d7%a8%d7%94-0600/"
+      "name": "מכשיר גרוב הידראולי למכונת הברגות, 2 עד 12 צול",
+      "price": "₪11,615המחיר המקורי היה: ₪11,615.₪8,250המחיר הנוכחי הוא: ₪8,250.",
+      "image": "https://www.dna-tools.co.il/wp-content/themes/kadence-child/images/hot-sale01.svg",
+      "url": "https://www.dna-tools.co.il/product/%d7%92%d7%a8%d7%95%d7%91-%d7%94%d7%99%d7%93%d7%a8%d7%90%d7%95%d7%9c%d7%99-%d7%a2%d7%93-12-%d7%a6%d7%95%d7%9c/?add-to-cart=909"
     },
     {
-      "name": "מכונה לריתוך סוקט שקע תקע לעבודה בגובה 63-125 מ\"מ HWT 125 SW Light הרנר",
-      "price": "₪29,205",
-      "image": "https://www.dna-tools.co.il/wp-content/uploads/2026/12/miniviase-square-300x300.png",
-      "url": "/?orderby=date&add-to-cart=24834"
+      "name": "מצלמת ביוב WPS-FH1-C23FH עם כבל 30 מטר",
+      "price": "₪15,150המחיר המקורי היה: ₪15,150.₪7,400המחיר הנוכחי הוא: ₪7,400.",
+      "image": "https://www.dna-tools.co.il/wp-content/themes/kadence-child/images/hot-sale01.svg",
+      "url": "https://www.dna-tools.co.il/product/%d7%a2%d7%a8%d7%9b%d7%aa-%d7%a6%d7%99%d7%9c%d7%95%d7%9d-%d7%a6%d7%a0%d7%a8%d7%aa-%d7%91%d7%99%d7%95%d7%91-hdlcd/?add-to-cart=829"
+    },
+    {
+      "name": "מד לחות סיכה (בלוטוט) MR55",
+      "price": "₪1,425המחיר המקורי היה: ₪1,425.₪1,049המחיר הנוכחי הוא: ₪1,049.",
+      "image": "https://www.dna-tools.co.il/wp-content/themes/kadence-child/images/hot-sale01.svg",
+      "url": "https://www.dna-tools.co.il/product/%d7%9e%d7%9b%d7%a9%d7%99%d7%a8-%d7%9c%d7%9e%d7%93%d7%99%d7%93%d7%aa-%d7%9c%d7%97%d7%95%d7%aa-flir-mr55/?add-to-cart=617"
+    },
+    {
+      "name": "מסור שרשרת נטען DEWALT DCMCS565N 18V XR (גוף בלבד)",
+      "price": "₪1,355המחיר המקורי היה: ₪1,355.₪1,130המחיר הנוכחי הוא: ₪1,130.",
+      "image": "https://www.dna-tools.co.il/wp-content/themes/kadence-child/images/hot-sale01.svg",
+      "url": "https://www.dna-tools.co.il/product/%d7%9e%d7%a1%d7%95%d7%a8-%d7%a9%d7%a8%d7%a9%d7%a8%d7%aa-dcmcs565n/?add-to-cart=24169"
+    },
+    {
+      "name": "מכשיר לחיצה מולטיגול נטען/חשמלי מקצועי REMS Mini-Press",
+      "price": "₪7,900המחיר המקורי היה: ₪7,900.₪7,550המחיר הנוכחי הוא: ₪7,550.",
+      "image": "https://www.dna-tools.co.il/wp-content/themes/kadence-child/images/hot-sale01.svg",
+      "url": "https://www.dna-tools.co.il/product/%d7%9e%d7%9b%d7%a9%d7%99%d7%a8-%d7%9c%d7%97%d7%99%d7%a6%d7%94-%d7%9e%d7%95%d7%9c%d7%98%d7%99%d7%92%d7%95%d7%9c-%d7%a0%d7%98%d7%a2%d7%9f-%d7%97%d7%a9%d7%9e%d7%9c%d7%99-%d7%9e%d7%a7%d7%a6%d7%95%d7%a2/?add-to-cart=16983"
+    },
+    {
+      "name": "תותב ריתוך לרוכבים PPR 20 מ\"מ הרנר (בחר קוטר צינור)",
+      "price": "₪1,375",
+      "image": "https://www.dna-tools.co.il/wp-content/uploads/2026/12/a11-nobg-sq-300x300.png",
+      "url": "https://www.dna-tools.co.il/product/%d7%aa%d7%95%d7%aa%d7%91-%d7%a8%d7%99%d7%aa%d7%95%d7%9a-%d7%9c%d7%a8%d7%95%d7%9b%d7%91%d7%99%d7%9d-ppr-20-%d7%94%d7%a8%d7%a0%d7%a8/"
+    },
+    {
+      "name": "דיסק יהלום דיוולט 230 מ\"מ DT40260-QZ",
+      "price": "₪320",
+      "image": "https://www.dna-tools.co.il/wp-content/uploads/2026/12/DT40260_1_1680-300x300.webp",
+      "url": "https://www.dna-tools.co.il/product/%d7%93%d7%99%d7%a1%d7%a7-%d7%99%d7%94%d7%9c%d7%95%d7%9d-dt40260-qz/?add-to-cart=24562"
+    },
+    {
+      "name": "מברגת אימפקט מילווקי פיול דור 4 M18FID3-0",
+      "price": "₪685",
+      "image": "https://www.dna-tools.co.il/wp-content/uploads/2026/12/milwaukee-m18-fid3-0-300x300.jpg",
+      "url": "https://www.dna-tools.co.il/product/%d7%9e%d7%91%d7%a8%d7%92%d7%aa-%d7%90%d7%99%d7%9e%d7%a4%d7%a7%d7%98-m18fid3-0/?add-to-cart=24575"
+    },
+    {
+      "name": "מכונה לריתוך סוקט שקע תקע לעבודה בגובה 63-125 מ\"מ NITO",
+      "price": "₪20,890",
+      "image": "https://www.dna-tools.co.il/wp-content/uploads/2026/12/nito-new-300x300.jpg",
+      "url": "https://www.dna-tools.co.il/product/%d7%9e%d7%9b%d7%95%d7%a0%d7%94-%d7%9c%d7%a8%d7%99%d7%aa%d7%95%d7%9a-%d7%a1%d7%95%d7%a7%d7%98-%d7%a9%d7%a7%d7%a2-%d7%aa%d7%a7%d7%a2-%d7%9c%d7%a2%d7%91%d7%95%d7%93%d7%94-%d7%91%d7%92%d7%95%d7%91%d7%94-6/?add-to-cart=24824"
     },
     {
       "name": "מברגה רוטטת מילווקי פיול דור 4 M18FPD3-0",
       "price": "₪685",
       "image": "https://www.dna-tools.co.il/wp-content/uploads/2026/12/milwaukee-m18-fpd3-0-300x300.jpg",
-      "url": "/?orderby=date&add-to-cart=24576"
+      "url": "https://www.dna-tools.co.il/product/%d7%9e%d7%91%d7%a8%d7%92%d7%94-%d7%a8%d7%95%d7%98%d7%98%d7%aa-m18fpd3-0/?add-to-cart=24576"
     },
     {
-      "name": "תותב ריתוך לרוכבים PPR 25 מ\"מ הרנר (בחר קוטר צינור)",
-      "price": "החל מ:₪1,375",
-      "image": "https://www.dna-tools.co.il/wp-content/uploads/2026/12/a11-nobg-sq-300x300.png",
-      "url": "https://www.dna-tools.co.il/product/%d7%aa%d7%95%d7%aa%d7%91-%d7%a8%d7%99%d7%aa%d7%95%d7%9a-%d7%9c%d7%a8%d7%95%d7%9b%d7%91%d7%99%d7%9d-ppr-25-%d7%94%d7%a8%d7%a0%d7%a8/"
+      "name": "רתכת אלקטרופיוז'ן HST 300 SN2RF לצנרת PE ו-PP עד 160 מ\"מ הרנר",
+      "price": "₪13,895",
+      "image": "https://www.dna-tools.co.il/wp-content/uploads/2026/12/hurner-hst-300-sn2rf-300x300.png",
+      "url": "https://www.dna-tools.co.il/product/hst-300-sn2rf-hurner/?add-to-cart=24699"
+    },
+    {
+      "name": "סוללה 2 אמפר למברגה דיוולט DCB203",
+      "price": "₪390",
+      "image": "https://www.dna-tools.co.il/wp-content/uploads/2026/12/DCB203_1_1680-300x300.webp",
+      "url": "https://www.dna-tools.co.il/product/%d7%a1%d7%95%d7%9c%d7%9c%d7%94-dcb203/?add-to-cart=24568"
+    },
+    {
+      "name": "וידאוסקופ FLIR VS80 עם ראש תרמי (VS80-IR21)",
+      "price": "₪18,220",
+      "image": "https://www.dna-tools.co.il/wp-content/uploads/2026/12/flir-vs80-ir21-300x300.png",
+      "url": "https://www.dna-tools.co.il/product/%d7%95%d7%99%d7%93%d7%90%d7%95%d7%a1%d7%a7%d7%95%d7%a4-flir-vs80-%d7%a2%d7%9d-%d7%a8%d7%90%d7%a9-%d7%aa%d7%a8%d7%9e%d7%99-vs80-ir21/?add-to-cart=25008"
+    },
+    {
+      "name": "וידאוסקופ FLIR VS80 עם ראש מצלמה להחלפה",
+      "price": "החל מ:₪18,490",
+      "image": "https://www.dna-tools.co.il/wp-content/uploads/2026/12/flir-vs80-kit-6-300x300.png",
+      "url": "https://www.dna-tools.co.il/product/%d7%95%d7%99%d7%93%d7%90%d7%95%d7%a1%d7%a7%d7%95%d7%a4-flir-vs80-%d7%a2%d7%9d-%d7%a8%d7%90%d7%a9-%d7%9e%d7%a6%d7%9c%d7%9e%d7%94-%d7%9c%d7%94%d7%97%d7%9c%d7%a4%d7%94/"
+    },
+    {
+      "name": "מכונה לריתוך פנים בלחץ גבוה 40-110 מ\"מ EASY WELD 110 T הרנר",
+      "price": "₪57,525",
+      "image": "https://www.dna-tools.co.il/wp-content/uploads/2026/12/ew152-300x285.png",
+      "url": "https://www.dna-tools.co.il/product/%d7%9e%d7%9b%d7%95%d7%a0%d7%94-%d7%9c%d7%a8%d7%99%d7%aa%d7%95%d7%9a-%d7%a4%d7%a0%d7%99%d7%9d-%d7%91%d7%9c%d7%97%d7%a5-%d7%92%d7%91%d7%95%d7%94-40-110-%d7%9e%d7%9e-easy-weld-110-t-%d7%94%d7%a8%d7%a0/?add-to-cart=24813"
+    },
+    {
+      "name": "עדשה תרמית FLIR FlexView 24°/14° שדה ראייה כפול",
+      "price": "₪25,820",
+      "image": "https://www.dna-tools.co.il/wp-content/uploads/2022/12/t300586-dfov-lens-300x300.png",
+      "url": "https://www.dna-tools.co.il/product/%d7%a2%d7%93%d7%a9%d7%94-%d7%aa%d7%a8%d7%9e%d7%99%d7%aa-flexview-%d7%a9%d7%93%d7%94-%d7%a8%d7%90%d7%99%d7%94-%d7%9b%d7%a4%d7%95%d7%9c/?add-to-cart=5553"
+    },
+    {
+      "name": "מד לחות מונחה חיישן הדמיה תרמי MR176",
+      "price": "₪6,969המחיר המקורי היה: ₪6,969.₪6,599המחיר הנוכחי הוא: ₪6,599.",
+      "image": "https://www.dna-tools.co.il/wp-content/themes/kadence-child/images/hot-sale01.svg",
+      "url": "https://www.dna-tools.co.il/product/%d7%9e%d7%93-%d7%9c%d7%97%d7%95%d7%aa-%d7%a2%d7%9d-%d7%94%d7%93%d7%9e%d7%99%d7%94-%d7%aa%d7%a8%d7%9e%d7%99%d7%aa-flir-mr176/?add-to-cart=623"
+    },
+    {
+      "name": "FLIR Edge – מצלמה תרמית אלחוטית ⁦80×60⁩",
+      "price": "₪2,290",
+      "image": "https://www.dna-tools.co.il/wp-content/uploads/2023/02/original-6-300x300.png",
+      "url": "https://www.dna-tools.co.il/product/flir-one-edge-wireless-thermal-camera/?add-to-cart=11651"
+    },
+    {
+      "name": "עדשת אינפרא אדום 45° ל-FLIR T1010 / T1020 / T1030sc, אורך מוקד 21.2 מ\"מ",
+      "price": "₪45,530",
+      "image": "https://www.dna-tools.co.il/wp-content/uploads/2022/12/t199066-300x300.jpg",
+      "url": "https://www.dna-tools.co.il/product/%d7%a2%d7%93%d7%a9%d7%aa-%d7%90%d7%99%d7%a0%d7%a4%d7%a8%d7%90-%d7%90%d7%93%d7%95%d7%9d-45-fov-21-2mm/?add-to-cart=5004"
+    },
+    {
+      "name": "מכשיר למדידת לחות MR40",
+      "price": "₪690",
+      "image": "https://www.dna-tools.co.il/wp-content/uploads/2022/08/mr40-3qtrtoplft-pins-01-300x300.png",
+      "url": "https://www.dna-tools.co.il/product/%d7%9e%d7%93%d7%99%d7%93%d7%aa-%d7%9c%d7%97%d7%95%d7%aa-%d7%91%d7%a7%d7%99%d7%a8/?add-to-cart=616"
+    },
+    {
+      "name": "FLIR TG298 – מצלמה תרמית ⁦160×120⁩",
+      "price": "₪6,969",
+      "image": "https://www.dna-tools.co.il/wp-content/uploads/2026/10/flir-tg298-back-laser-300x300.png",
+      "url": "https://www.dna-tools.co.il/product/%d7%9e%d7%a6%d7%9c%d7%9e%d7%94-%d7%aa%d7%a8%d7%9e%d7%99%d7%aa-tg298/?add-to-cart=614"
+    },
+    {
+      "name": "חלון בדיקה תרמית עגול FLIR IRW-2C, IRW-3C ו-IRW-4C מאלומיניום",
+      "price": "החל מ:₪1,495",
+      "image": "https://www.dna-tools.co.il/wp-content/uploads/2026/11/flir-irw-round-aluminum-ir-windows-300x300.png",
+      "url": "https://www.dna-tools.co.il/product/%d7%97%d7%9c%d7%95%d7%9f-%d7%91%d7%93%d7%99%d7%a7%d7%94-%d7%aa%d7%a8%d7%9e%d7%99-flir/"
+    },
+    {
+      "name": "FLIR E76 – מצלמה תרמית ⁦320×240⁩",
+      "price": "₪36,100",
+      "image": "https://www.dna-tools.co.il/wp-content/uploads/2026/11/FLIR-E76-hero-square-300x300.jpg",
+      "url": "https://www.dna-tools.co.il/product/%d7%9e%d7%a6%d7%9c%d7%9e%d7%94-%d7%aa%d7%a8%d7%9e%d7%99%d7%aa-flir-e76/?add-to-cart=659"
+    },
+    {
+      "name": "ספק כוח FLIR T910814 עם תקעים מרובים למצלמות תרמיות Exx, T6xx ו-T10xx",
+      "price": "₪1,085",
+      "image": "https://www.dna-tools.co.il/wp-content/uploads/2024/03/מטען-למצלמה-תרמית-E40BX-300x300.png",
+      "url": "https://www.dna-tools.co.il/product/%d7%a1%d7%a4%d7%a7-%d7%9b%d7%95%d7%97-flir-t910814/?add-to-cart=12025"
+    },
+    {
+      "name": "מד חום אינפרא-אדום FLIR TG56-2 עם יחס 30:1 וחיישן מגע",
+      "price": "₪1,550",
+      "image": "https://www.dna-tools.co.il/wp-content/uploads/2026/12/flir-tg56-2-300x300.png",
+      "url": "https://www.dna-tools.co.il/product/%d7%9e%d7%93-%d7%97%d7%95%d7%9d-%d7%90%d7%99%d7%a0%d7%a4%d7%a8%d7%90-%d7%90%d7%93%d7%95%d7%9d-flir-tg56-2-%d7%a2%d7%9d-%d7%99%d7%97%d7%a1-301-%d7%95%d7%97%d7%99%d7%99%d7%a9%d7%9f-%d7%9e%d7%92%d7%a2/?add-to-cart=25036"
+    },
+    {
+      "name": "מד חום אינפרא-אדום FLIR TG54-2 עם יחס 20:1",
+      "price": "₪1,085",
+      "image": "https://www.dna-tools.co.il/wp-content/uploads/2026/12/flir-tg54-2-300x300.png",
+      "url": "https://www.dna-tools.co.il/product/%d7%9e%d7%93-%d7%97%d7%95%d7%9d-%d7%90%d7%99%d7%a0%d7%a4%d7%a8%d7%90-%d7%90%d7%93%d7%95%d7%9d-flir-tg54-2-%d7%a2%d7%9d-%d7%99%d7%97%d7%a1-201/?add-to-cart=25035"
+    },
+    {
+      "name": "חותך שרשרת לצנרת פלסטיק 160-500 מ\"מ ROTHENBERGER 999E",
+      "price": "₪16,185",
+      "image": "https://www.dna-tools.co.il/wp-content/uploads/2026/12/plastic-800-300x300.jpg",
+      "url": "https://www.dna-tools.co.il/product/%d7%97%d7%95%d7%aa%d7%9a-%d7%a9%d7%a8%d7%a9%d7%a8%d7%aa-%d7%9c%d7%a6%d7%a0%d7%a8%d7%aa-%d7%a4%d7%9c%d7%a1%d7%98%d7%99%d7%a7-160-500-%d7%9e%d7%9e-rothenberger-999e/?add-to-cart=25033"
+    },
+    {
+      "name": "חותך שרשרת לצנרת יציקה ROTHENBERGER 999 (בחר דגם)",
+      "price": "החל מ:₪4,150",
+      "image": "https://www.dna-tools.co.il/wp-content/uploads/2026/12/cast-800-300x300.jpg",
+      "url": "https://www.dna-tools.co.il/product/%d7%97%d7%95%d7%aa%d7%9a-%d7%a9%d7%a8%d7%a9%d7%a8%d7%aa-%d7%9c%d7%a6%d7%a0%d7%a8%d7%aa-%d7%99%d7%a6%d7%99%d7%a7%d7%94-rothenberger-999-%d7%91%d7%97%d7%a8-%d7%93%d7%92%d7%9d/"
+    },
+    {
+      "name": "להב לחותך שרשרת ROTHENBERGER H14S (בחר סוג)",
+      "price": "החל מ:₪285",
+      "image": "https://www.dna-tools.co.il/wp-content/uploads/2026/12/h14s-800-300x300.jpg",
+      "url": "https://www.dna-tools.co.il/product/%d7%9c%d7%94%d7%91-%d7%9c%d7%97%d7%95%d7%aa%d7%9a-%d7%a9%d7%a8%d7%a9%d7%a8%d7%aa-rothenberger-h14s-%d7%91%d7%97%d7%a8-%d7%a1%d7%95%d7%92/"
+    },
+    {
+      "name": "חותך שרשרת לצנרת ברזל, פלדה ונירוסטה 250-350 מ\"מ ROTHENBERGER H14S",
+      "price": "₪15,680",
+      "image": "https://www.dna-tools.co.il/wp-content/uploads/2026/12/h14s-800-300x300.jpg",
+      "url": "https://www.dna-tools.co.il/product/%d7%97%d7%95%d7%aa%d7%9a-%d7%a9%d7%a8%d7%a9%d7%a8%d7%aa-%d7%9c%d7%a6%d7%a0%d7%a8%d7%aa-%d7%91%d7%a8%d7%96%d7%9c-%d7%a4%d7%9c%d7%93%d7%94-%d7%95%d7%a0%d7%99%d7%a8%d7%95%d7%a1%d7%98%d7%94-250-350/?add-to-cart=25024"
+    },
+    {
+      "name": "חותך שרשרת לצנרת נחושת 20-100 מ\"מ ROTHENBERGER CHAIN PIPE CUTTER",
+      "price": "₪1,550",
+      "image": "https://www.dna-tools.co.il/wp-content/uploads/2026/12/c1-300x300.jpg",
+      "url": "https://www.dna-tools.co.il/product/%d7%97%d7%95%d7%aa%d7%9a-%d7%a9%d7%a8%d7%a9%d7%a8%d7%aa-%d7%9c%d7%a6%d7%a0%d7%a8%d7%aa-%d7%a0%d7%97%d7%95%d7%a9%d7%aa-20-100-%d7%9e%d7%9e-rothenberger-chain-pipe-cutter/?add-to-cart=25023"
     },
     {
       "name": "חותך צנרת פלסטיק ידני הקפי ROTHENBERGER TC PL (בחר טווח)",
       "price": "החל מ:₪1,195",
       "image": "https://www.dna-tools.co.il/wp-content/uploads/2026/12/tcpl-800-300x300.jpg",
       "url": "https://www.dna-tools.co.il/product/%d7%97%d7%95%d7%aa%d7%9a-%d7%a6%d7%a0%d7%a8%d7%aa-%d7%a4%d7%9c%d7%a1%d7%98%d7%99%d7%a7-%d7%99%d7%93%d7%a0%d7%99-%d7%94%d7%a7%d7%a4%d7%99-rothenberger-tc-pl/"
-    },
-    {
-      "name": "ניפל מגולבן 3 צול (בחר אורך)",
-      "price": "החל מ:₪29.50",
-      "image": "https://www.dna-tools.co.il/wp-content/uploads/2026/07/ניפל-מגולבן-1-300x300.jpg",
-      "url": "https://www.dna-tools.co.il/product/%d7%a0%d7%99%d7%a4%d7%9c-%d7%9e%d7%92%d7%95%d7%9c%d7%91%d7%9f-3-%d7%a6%d7%95%d7%9c-%d7%91%d7%97%d7%a8-%d7%90%d7%95%d7%a8%d7%9a/"
-    },
-    {
-      "name": "ניפל מגולבן 2 צול (בחר אורך)",
-      "price": "החל מ:₪16.51",
-      "image": "https://www.dna-tools.co.il/wp-content/uploads/2026/07/ניפל-מגולבן-1-300x300.jpg",
-      "url": "https://www.dna-tools.co.il/product/%d7%a0%d7%99%d7%a4%d7%9c-%d7%9e%d7%92%d7%95%d7%9c%d7%91%d7%9f-2-%d7%a6%d7%95%d7%9c-%d7%91%d7%97%d7%a8-%d7%90%d7%95%d7%a8%d7%9a/"
-    },
-    {
-      "name": "חותך צנרת ידני HSTCUT הרנר (בחר דגם)",
-      "price": "החל מ:₪540",
-      "image": "https://www.dna-tools.co.il/wp-content/uploads/2026/12/hst-cutter-300x300.png",
-      "url": "https://www.dna-tools.co.il/product/%d7%97%d7%95%d7%aa%d7%9a-%d7%a6%d7%a0%d7%a8%d7%aa-%d7%99%d7%93%d7%a0%d7%99-hstcut-%d7%94%d7%a8%d7%a0%d7%a8/"
-    },
-    {
-      "name": "חותך צנרת ידני HR PL הרנר (בחר דגם)",
-      "price": "החל מ:₪845",
-      "image": "https://www.dna-tools.co.il/wp-content/uploads/2026/12/hr-cutter-300x290.png",
-      "url": "https://www.dna-tools.co.il/product/%d7%97%d7%95%d7%aa%d7%9a-%d7%a6%d7%a0%d7%a8%d7%aa-%d7%99%d7%93%d7%a0%d7%99-hr-pl-%d7%94%d7%a8%d7%a0%d7%a8/"
-    },
-    {
-      "name": "מכונה הידראולית לריתוך פנים BASIC הרנר (בחר טווח עבודה)",
-      "price": "החל מ:₪56,640",
-      "image": "https://www.dna-tools.co.il/wp-content/uploads/2026/12/basic-800-300x300.jpg",
-      "url": "https://www.dna-tools.co.il/product/%d7%9e%d7%9b%d7%95%d7%a0%d7%94-%d7%94%d7%99%d7%93%d7%a8%d7%90%d7%95%d7%9c%d7%99%d7%aa-%d7%9c%d7%a8%d7%99%d7%aa%d7%95%d7%9a-%d7%a4%d7%a0%d7%99%d7%9d-basic-%d7%94%d7%a8%d7%a0%d7%a8/"
-    },
-    {
-      "name": "FLIR T530 – מצלמה תרמית ⁦320×240⁩",
-      "price": "",
-      "image": "https://www.dna-tools.co.il/wp-content/uploads/2026/10/flir-t530-dual-fov-300x300.png",
-      "url": "https://www.dna-tools.co.il/product/%d7%9e%d7%a6%d7%9c%d7%9e%d7%94-%d7%aa%d7%a8%d7%9e%d7%99%d7%aa-t530/"
-    },
-    {
-      "name": "FLIR T865 – מצלמה תרמית ⁦640×480⁩",
-      "price": "",
-      "image": "https://www.dna-tools.co.il/wp-content/uploads/2026/11/FLIR-T865-front-300x300.jpg",
-      "url": "https://www.dna-tools.co.il/product/%d7%9e%d7%a6%d7%9c%d7%9e%d7%94-%d7%aa%d7%a8%d7%9e%d7%99%d7%aa-t865/"
-    },
-    {
-      "name": "FLIR i64 – מצלמה תרמית ⁦640×480⁩",
-      "price": "₪48,988",
-      "image": "https://www.dna-tools.co.il/wp-content/uploads/2026/11/FLIR-i64-front-300x300.jpg",
-      "url": "/?orderby=date&add-to-cart=19812"
-    },
-    {
-      "name": "FLIR E96 – מצלמה תרמית ⁦640×480⁩",
-      "price": "",
-      "image": "https://www.dna-tools.co.il/wp-content/uploads/2026/11/FLIR-E96-hero-square-300x300.jpg",
-      "url": "https://www.dna-tools.co.il/product/%d7%9e%d7%a6%d7%9c%d7%9e%d7%94-%d7%aa%d7%a8%d7%9e%d7%99%d7%aa-e96-%d7%91%d7%a8%d7%96%d7%95%d7%9c%d7%95%d7%a6%d7%99%d7%94-%d7%92%d7%91%d7%95%d7%94%d7%94/"
-    },
-    {
-      "name": "מד לחות נצמד עם בלוטות' MR59",
-      "price": "₪1,666.50המחיר המקורי היה: ₪1,666.50.₪1,449המחיר הנוכחי הוא: ₪1,449.",
-      "image": "https://www.dna-tools.co.il/wp-content/themes/kadence-child/images/hot-sale01.svg",
-      "url": "/?orderby=date&add-to-cart=619"
-    },
-    {
-      "name": "מכשיר למדידת לחות MR40",
-      "price": "₪690",
-      "image": "https://www.dna-tools.co.il/wp-content/uploads/2022/08/mr40-3qtrtoplft-pins-01-300x300.png",
-      "url": "/?orderby=date&add-to-cart=616"
-    },
-    {
-      "name": "עדשת אינפרא אדום 45° ל-FLIR T1010 / T1020 / T1030sc, אורך מוקד 21.2 מ\"מ",
-      "price": "₪45,530",
-      "image": "https://www.dna-tools.co.il/wp-content/uploads/2022/12/t199066-300x300.jpg",
-      "url": "/?orderby=date&add-to-cart=5004"
-    },
-    {
-      "name": "עדשה תרמית FLIR 14° למצלמות Exx",
-      "price": "₪13,245",
-      "image": "https://www.dna-tools.co.il/wp-content/uploads/2022/11/exxlens-1-300x300.jpg",
-      "url": "/?orderby=date&add-to-cart=4940"
-    },
-    {
-      "name": "FLIR E76 – מצלמה תרמית ⁦320×240⁩",
-      "price": "₪36,100",
-      "image": "https://www.dna-tools.co.il/wp-content/uploads/2026/11/FLIR-E76-hero-square-300x300.jpg",
-      "url": "/?orderby=date&add-to-cart=659"
-    },
-    {
-      "name": "FLIR E86 – מצלמה תרמית ⁦464×348⁩",
-      "price": "",
-      "image": "https://www.dna-tools.co.il/wp-content/uploads/2026/11/FLIR-E86-hero-square-300x300.jpg",
-      "url": "/?orderby=date&add-to-cart=662"
     },
     {
       "name": "מכונה הידראולית לריתוך פנים 125-1400 מ\"מ עם רישום נתונים WELDCONTROL הרנר (בחר טווח עבודה)",
@@ -276,40 +318,46 @@
       "url": "https://www.dna-tools.co.il/product/%d7%9e%d7%9b%d7%95%d7%a0%d7%94-%d7%94%d7%99%d7%93%d7%a8%d7%90%d7%95%d7%9c%d7%99%d7%aa-%d7%9c%d7%a8%d7%99%d7%aa%d7%95%d7%9a-%d7%a4%d7%a0%d7%99%d7%9d-weldcontrol-%d7%94%d7%a8%d7%a0%d7%a8/"
     },
     {
+      "name": "מכונה הידראולית לריתוך פנים BASIC הרנר (בחר טווח עבודה)",
+      "price": "החל מ:₪56,640",
+      "image": "https://www.dna-tools.co.il/wp-content/uploads/2026/12/basic-800-300x300.jpg",
+      "url": "https://www.dna-tools.co.il/product/%d7%9e%d7%9b%d7%95%d7%a0%d7%94-%d7%94%d7%99%d7%93%d7%a8%d7%90%d7%95%d7%9c%d7%99%d7%aa-%d7%9c%d7%a8%d7%99%d7%aa%d7%95%d7%9a-%d7%a4%d7%a0%d7%99%d7%9d-basic-%d7%94%d7%a8%d7%a0%d7%a8/"
+    },
+    {
       "name": "תותב ריתוך לרוכבים PPR 32 מ\"מ הרנר (בחר קוטר צינור)",
       "price": "₪1,375",
       "image": "https://www.dna-tools.co.il/wp-content/uploads/2026/12/a11-nobg-sq-300x300.png",
       "url": "https://www.dna-tools.co.il/product/%d7%aa%d7%95%d7%aa%d7%91-%d7%a8%d7%99%d7%aa%d7%95%d7%9a-%d7%9c%d7%a8%d7%95%d7%9b%d7%91%d7%99%d7%9d-ppr-32-%d7%94%d7%a8%d7%a0%d7%a8/"
     },
     {
-      "name": "תותב ריתוך לרוכבים PPR 20 מ\"מ הרנר (בחר קוטר צינור)",
-      "price": "₪1,375",
+      "name": "תותב ריתוך לרוכבים PPR 25 מ\"מ הרנר (בחר קוטר צינור)",
+      "price": "החל מ:₪1,375",
       "image": "https://www.dna-tools.co.il/wp-content/uploads/2026/12/a11-nobg-sq-300x300.png",
-      "url": "https://www.dna-tools.co.il/product/%d7%aa%d7%95%d7%aa%d7%91-%d7%a8%d7%99%d7%aa%d7%95%d7%9a-%d7%9c%d7%a8%d7%95%d7%9b%d7%91%d7%99%d7%9d-ppr-20-%d7%94%d7%a8%d7%a0%d7%a8/"
+      "url": "https://www.dna-tools.co.il/product/%d7%aa%d7%95%d7%aa%d7%91-%d7%a8%d7%99%d7%aa%d7%95%d7%9a-%d7%9c%d7%a8%d7%95%d7%9b%d7%91%d7%99%d7%9d-ppr-25-%d7%94%d7%a8%d7%a0%d7%a8/"
     },
     {
       "name": "מכונה לריתוך סוקט שקע תקע לעבודה בגובה 63-125 מ\"מ 7125/LI הרנר",
       "price": "₪23,895",
       "image": "https://www.dna-tools.co.il/wp-content/uploads/2026/12/h7125-square-300x300.jpg",
-      "url": "/shop/?orderby=date&add-to-cart=24835"
+      "url": "https://www.dna-tools.co.il/product/%d7%9e%d7%9b%d7%95%d7%a0%d7%94-%d7%9c%d7%a8%d7%99%d7%aa%d7%95%d7%9a-%d7%a1%d7%95%d7%a7%d7%98-%d7%a9%d7%a7%d7%a2-%d7%aa%d7%a7%d7%a2-%d7%9c%d7%a2%d7%91%d7%95%d7%93%d7%94-%d7%91%d7%92%d7%95%d7%91%d7%94-3/?add-to-cart=24835"
+    },
+    {
+      "name": "מכונה לריתוך סוקט שקע תקע לעבודה בגובה 63-125 מ\"מ HWT 125 SW Light הרנר",
+      "price": "₪29,205",
+      "image": "https://www.dna-tools.co.il/wp-content/uploads/2026/12/miniviase-square-300x300.png",
+      "url": "https://www.dna-tools.co.il/product/%d7%9e%d7%9b%d7%95%d7%a0%d7%94-%d7%9c%d7%a8%d7%99%d7%aa%d7%95%d7%9a-%d7%a1%d7%95%d7%a7%d7%98-%d7%a9%d7%a7%d7%a2-%d7%aa%d7%a7%d7%a2-%d7%9c%d7%a2%d7%91%d7%95%d7%93%d7%94-%d7%91%d7%92%d7%95%d7%91%d7%94-2/?add-to-cart=24834"
     },
     {
       "name": "מברגה לריתוך סוקט שקע תקע לעבודה בגובה 63-125 מ\"מ MINIVIASE הרנר",
       "price": "₪27,085",
       "image": "https://www.dna-tools.co.il/wp-content/uploads/2026/12/miniviase-300x300.png",
-      "url": "/shop/?orderby=date&add-to-cart=24825"
-    },
-    {
-      "name": "מכונה לריתוך סוקט שקע תקע לעבודה בגובה 63-125 מ\"מ NITO",
-      "price": "₪20,890",
-      "image": "https://www.dna-tools.co.il/wp-content/uploads/2026/12/nito-new-300x300.jpg",
-      "url": "/shop/?orderby=date&add-to-cart=24824"
+      "url": "https://www.dna-tools.co.il/product/%d7%9e%d7%91%d7%a8%d7%92%d7%94-%d7%9c%d7%a8%d7%99%d7%aa%d7%95%d7%9a-%d7%a1%d7%95%d7%a7%d7%98-%d7%a9%d7%a7%d7%a2-%d7%aa%d7%a7%d7%a2-%d7%9c%d7%a2%d7%91%d7%95%d7%93%d7%94-%d7%91%d7%92%d7%95%d7%91%d7%94-6/?add-to-cart=24825"
     },
     {
       "name": "גוף חימום לריתוך סוקט שקע תקע 20-125 מ\"מ SOCKET מקלרוי",
       "price": "₪18,585",
       "image": "https://www.dna-tools.co.il/wp-content/uploads/2026/12/socket-mcelroy-300x300.png",
-      "url": "/shop/?orderby=date&add-to-cart=24823"
+      "url": "https://www.dna-tools.co.il/product/%d7%92%d7%95%d7%a3-%d7%97%d7%99%d7%9e%d7%95%d7%9d-%d7%9c%d7%a8%d7%99%d7%aa%d7%95%d7%9a-%d7%a1%d7%95%d7%a7%d7%98-%d7%a9%d7%a7%d7%a2-%d7%aa%d7%a7%d7%a2-20-125-%d7%9e%d7%9e-socket-%d7%9e%d7%a7%d7%9c/?add-to-cart=24823"
     },
     {
       "name": "פלטת חימום ידנית לצנרת HDPE הרנר (בחר דגם)",
@@ -318,70 +366,22 @@
       "url": "https://www.dna-tools.co.il/product/%d7%a4%d7%9c%d7%98%d7%aa-%d7%97%d7%99%d7%9e%d7%95%d7%9d-%d7%99%d7%93%d7%a0%d7%99%d7%aa-%d7%9c%d7%a6%d7%a0%d7%a8%d7%aa-hdpe-%d7%94%d7%a8%d7%a0%d7%a8/"
     },
     {
-      "name": "מכונה לריתוך פנים בלחץ גבוה 40-110 מ\"מ EASY WELD 110 T הרנר",
-      "price": "₪57,525",
-      "image": "https://www.dna-tools.co.il/wp-content/uploads/2026/12/ew152-300x285.png",
-      "url": "/shop/?orderby=date&add-to-cart=24813"
-    },
-    {
       "name": "מכונה לריתוך פנים ידנית בלחץ גבוה 40-110 מ\"מ EASY WELD 110 הרנר",
       "price": "₪44,250",
       "image": "https://www.dna-tools.co.il/wp-content/uploads/2026/12/ew051-300x300.png",
-      "url": "/shop/?orderby=date&add-to-cart=24812"
+      "url": "https://www.dna-tools.co.il/product/%d7%9e%d7%9b%d7%95%d7%a0%d7%94-%d7%9c%d7%a8%d7%99%d7%aa%d7%95%d7%9a-%d7%a4%d7%a0%d7%99%d7%9d-%d7%99%d7%93%d7%a0%d7%99%d7%aa-%d7%91%d7%9c%d7%97%d7%a5-%d7%92%d7%91%d7%95%d7%94-40-110-%d7%9e%d7%9e-easy/?add-to-cart=24812"
     },
     {
-      "name": "מכונה לריתוך פנים חשמלית בלחץ גבוה 40-110 מ\"מ EASY WELD 110 הרנר",
-      "price": "₪51,155",
-      "image": "https://www.dna-tools.co.il/wp-content/uploads/2026/12/ew052-300x300.png",
-      "url": "/shop/?orderby=date&add-to-cart=24811"
-    },
-    {
-      "name": "מכונה לריתוך פנים 90-315 מ\"מ SE 315 הרנר",
-      "price": "₪46,905",
-      "image": "https://www.dna-tools.co.il/wp-content/uploads/2026/12/se315-300x300.png",
-      "url": "/shop/?orderby=date&add-to-cart=24808"
-    },
-    {
-      "name": "מכונה לריתוך פנים 75-250 מ\"מ NV1/6250 הרנר",
-      "price": "₪33,190",
-      "image": "https://www.dna-tools.co.il/wp-content/uploads/2026/12/nv1-300x300.png",
-      "url": "/shop/?orderby=date&add-to-cart=24807"
-    },
-    {
-      "name": "כלי ליצירת פאזה הרנר (בחר גודל)",
-      "price": "החל מ:₪960",
-      "image": "https://www.dna-tools.co.il/wp-content/uploads/2026/12/chamfer-300x300.png",
-      "url": "https://www.dna-tools.co.il/product/%d7%9b%d7%9c%d7%99-%d7%9c%d7%99%d7%a6%d7%99%d7%a8%d7%aa-%d7%a4%d7%90%d7%96%d7%94-%d7%94%d7%a8%d7%a0%d7%a8/"
-    },
-    {
-      "name": "לוחץ צינורות הרנר ידני או הידראולי (בחר דגם)",
-      "price": "החל מ:₪4,870",
-      "image": "https://www.dna-tools.co.il/wp-content/uploads/2026/12/squeezer-300x300.png",
-      "url": "https://www.dna-tools.co.il/product/%d7%9c%d7%95%d7%97%d7%a5-%d7%a6%d7%99%d7%a0%d7%95%d7%a8%d7%95%d7%aa-%d7%94%d7%a8%d7%a0%d7%a8/"
-    },
-    {
-      "name": "חותך צינורות פלסטיק ידני לקטרים גדולים הרנר (בחר דגם)",
-      "price": "החל מ:₪6,020",
-      "image": "https://www.dna-tools.co.il/wp-content/uploads/2026/12/big-cutter-300x300.png",
-      "url": "https://www.dna-tools.co.il/product/%d7%97%d7%95%d7%aa%d7%9a-%d7%a6%d7%99%d7%a0%d7%95%d7%a8%d7%95%d7%aa-%d7%a4%d7%9c%d7%a1%d7%98%d7%99%d7%a7-%d7%99%d7%93%d7%a0%d7%99-%d7%9c%d7%a7%d7%98%d7%a8%d7%99%d7%9d-%d7%92%d7%93%d7%95%d7%9c%d7%99/"
-    },
-    {
-      "name": "מגרדת צינורות 0600 לחיבור למברגה הרנר (בחר דגם)",
-      "price": "החל מ:₪1,995",
-      "image": "https://www.dna-tools.co.il/wp-content/uploads/2026/12/scraper-0600-300x230.png",
-      "url": "https://www.dna-tools.co.il/product/%d7%9e%d7%92%d7%a8%d7%93%d7%aa-%d7%a6%d7%99%d7%a0%d7%95%d7%a8%d7%95%d7%aa-0600-%d7%9c%d7%9e%d7%91%d7%a8%d7%92%d7%94/"
-    },
-    {
-      "name": "מצלמת ביוב WPS-FH1-C23FH עם כבל 30 מטר",
-      "price": "₪15,150המחיר המקורי היה: ₪15,150.₪7,400המחיר הנוכחי הוא: ₪7,400.",
+      "name": "מצלמת צנרת מתפלסת (Self-Leveling) | ראש 28 מ\"מ WPS-A1-C28 | ממשק עברית",
+      "price": "₪5,200המחיר המקורי היה: ₪5,200.₪4,185המחיר הנוכחי הוא: ₪4,185.",
       "image": "https://www.dna-tools.co.il/wp-content/themes/kadence-child/images/hot-sale01.svg",
-      "url": "/?orderby=popularity&add-to-cart=829"
+      "url": "https://www.dna-tools.co.il/product/%d7%9e%d7%a6%d7%9c%d7%9e%d7%94-%d7%9c%d7%91%d7%99%d7%95%d7%91-20-%d7%9e%d7%98%d7%a8/?add-to-cart=683"
     },
     {
-      "name": "מצלמת צנרת מקצועית ראש מסתובב 360° | דגם WPS-B1-C22H | כולל מונה מטר",
-      "price": "₪6,650המחיר המקורי היה: ₪6,650.₪5,250המחיר הנוכחי הוא: ₪5,250.",
+      "name": "מאתר תשתיות תת קרקעיות מדויק SuperCAT4+",
+      "price": "₪21,950המחיר המקורי היה: ₪21,950.₪20,500המחיר הנוכחי הוא: ₪20,500.",
       "image": "https://www.dna-tools.co.il/wp-content/themes/kadence-child/images/hot-sale01.svg",
-      "url": "/?orderby=popularity&add-to-cart=20044"
+      "url": "https://www.dna-tools.co.il/product/%d7%a1%d7%98-%d7%90%d7%99%d7%aa%d7%95%d7%a8-%d7%aa%d7%a9%d7%aa%d7%99%d7%95%d7%aa-%d7%9e%d7%a9%d7%93%d7%a8%d7%9e%d7%a7%d7%9c%d7%98-rd7200st1/"
     }
   ],
   "total_products": 50,
